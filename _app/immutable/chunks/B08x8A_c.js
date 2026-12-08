@@ -1,0 +1,1 @@
+import{G as r,a as d,y as c,z as u}from"./DDOahVAT.js";function y(a,t,l,n,h,m){var i,f;if(c&&u(),(i=t.$$host)!=null&&i.$$shadowRoot){const o=r("slot");d(a,o);return}var e=(f=t.$$slots)==null?void 0:f[l],s=!1;e===!0&&(e=t.children,s=!0),e===void 0||e(a,s?()=>n:n)}export{y as s};

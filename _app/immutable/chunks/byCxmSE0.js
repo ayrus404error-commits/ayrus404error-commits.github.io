@@ -1,0 +1,1 @@
+const a={date:"21st and 22nd November 2026",venue:"Ridge Park, Gangtok, Sikkim",heroImage:"/images/doc/travel-mart/sttf-2026-stage.jpg",floorMaps:[{src:"/images/doc/travel-mart/travel-mart-2026-floor-map-1.jpg",alt:"Event Floor Map"},{src:"/images/doc/travel-mart/travel-mart-2026-floor-map-2.jpg",alt:"Event Floor Map"}]};export{a as t};

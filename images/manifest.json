@@ -1,0 +1,168 @@
+{
+  "downloadedAt": "2026-10-21T14:42:02.074Z",
+  "total": 32,
+  "successful": 0,
+  "failed": 32,
+  "images": [
+    {
+      "filename": "hero-mountain1.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "hero-mountain2.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "hero-mountain3.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "mountain-bg1.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "mountain-bg2.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "mountain-bg3.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "prayer-flags.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "event-f1launch.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "event-heineken.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "event-sap.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "event-losar.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "event-saga.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "event-pang.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "event-art.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "event-trade.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "event-media.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "cat-corporate.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "cat-cultural.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "cat-exhibitions.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "cat-media.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "catdetail-corporate.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "catdetail-cultural.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "catdetail-exhibitions.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "catdetail-media.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "team-tenzing.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "team-priya.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "team-karma.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "team-arjun.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "detail-corporate.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "detail-cultural.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "detail-exhibitions.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    },
+    {
+      "filename": "detail-media.jpg",
+      "success": false,
+      "error": "Failed: 503"
+    }
+  ]
+}
